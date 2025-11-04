@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Advertencia de Navegación - Google Chrome</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #202124;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      text-align: left;
+      padding-top: 40px;
+      padding-bottom: 40px;
+    }
+
+    .container {
+      max-width: 560px;
+      width: 100%;
+      padding: 0 24px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+      padding: 32px;
+      margin-bottom: 24px;
+    }
+
+    .warning-icon {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 24px;
+    }
+
+    .warning-icon svg {
+      width: 100%;
+      height: 100%;
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 500;
+      color: #202124;
+      margin: 0 0 16px;
+      line-height: 1.4;
+    }
+
+    p {
+      font-size: 15px;
+      color: #5f6368;
+      line-height: 1.6;
+      margin: 0 0 16px;
+    }
+
+    .domain {
+      font-weight: 500;
+      color: #d93025;
+      font-size: 16px;
+      margin: 16px 0;
+      word-break: break-all;
+      padding: 8px 0;
+    }
+
+    /* FAQ styles */
+    .faq-item {
+      border-bottom: 1px solid #e0e0e0;
+      padding: 16px 0;
+    }
+
+    .faq-question {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      cursor: pointer;
+      font-weight: 500;
+      color: #202124;
+      font-size: 15px;
+    }
+
+    .faq-question:hover {
+      color: #1a73e8;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.25s ease, opacity 0.25s ease, padding 0.25s ease;
+      font-size: 15px;
+      color: #5f6368;
+      line-height: 1.6;
+      padding: 0 0 0 24px;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 200px;
+      opacity: 1;
+      padding: 16px 0 16px 24px;
+    }
+
+    .arrow {
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.active .arrow {
+      transform: rotate(180deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="warning-icon">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#d93025">
+          <path d="M1 21h22L12 2 1 21zm12-3h-2v-2h2v2zm0-4h-2v-4h2v4z"/>
+        </svg>
+      </div>
+
+      <h1>Esta página puede no ser segura</h1>
+
+      <p>Google Chrome ha detectado que el sitio al que intentas acceder podría ser una página de phishing diseñada para robar tus datos personales.</p>
+
+      <p>El dominio asociado es:</p>
+      <div class="domain">𖤍𝐁𝐞𝐫𝐌𝐚𝐭_𝐂𝐨𝐝𝐞𖤍</div>
+
+      <p>Por tu seguridad, se recomienda no continuar. Si no reconoces este sitio, vuelve atrás.</p>
+    </div>
+
+    <div class="card">
+      <h2 style="font-size: 18px; margin-bottom: 16px; color: #202124;">Preguntas frecuentes</h2>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>¿Qué es phishing?</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          El phishing es una técnica de ciberataque en la que los delincuentes crean sitios web falsos que imitan a servicios legítimos (como bancos, redes sociales o correos) para engañarte y robar tus credenciales o datos personales , también multimedia Fotos , Videos & Audio.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>¿Qué información pueden robar?</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          Pueden robar tu nombre de usuario, contraseñas, números de tarjetas de crédito, documentos de identidad, mensajes privados y cualquier dato que ingreses en el sitio falso.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>¿Cómo identificar un sitio falso?</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          Revisa la URL: ¿tiene errores ortográficos o caracteres extraños? ¿El sitio usa HTTPS? ¿Tiene un diseño poco profesional? Chrome y otros navegadores suelen advertirte si el sitio es conocido por actividades maliciosas.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>¿Es seguro continuar de todas formas?</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          No. Si Chrome ha bloqueado el sitio, es porque se ha detectado un riesgo real. Continuar podría comprometer tus datos. Solo hazlo si estás absolutamente seguro de que es un error (falso positivo) y entiendes los riesgos.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          <span>¿Qué hace Google con esta advertencia?</span>
+          <span class="arrow">▼</span>
+        </div>
+        <div class="faq-answer">
+          Google utiliza el servicio Safe Browsing para comparar las URLs con una lista actualizada de sitios peligrosos. Si hay coincidencia, muestra esta advertencia para proteger tu privacidad y seguridad.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.faq-question').forEach((question, index) => {
+      question.addEventListener('click', () => {
+        const item = question.closest('.faq-item');
+        item.classList.toggle('active');
+      });
+    });
+  </script>
+</body>
+</html>
